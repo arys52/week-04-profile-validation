@@ -1,0 +1,5 @@
+@model ProfileSummary
+@{ ViewData["Title"] = "Жарамды профиль"; }
+<h1>Профиль деректері жарамды</h1>
+<dl><dt>Аты мен тегі</dt><dd>@Model.FirstName @Model.LastName</dd><dt>Пошта</dt><dd>@Model.Email</dd><dt>Жас</dt><dd>@Model.Age</dd></dl>
+<a asp-action="Index">Формаға оралу</a>
